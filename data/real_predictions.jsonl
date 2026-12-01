@@ -80,4 +80,5 @@
 {"target_issue": "2026317", "kill": 5, "win": 40, "k": 256, "published_at": "2026-11-26 22:58:43", "last_issue": "2026316", "last_draw": "145", "top3": [5, 4, 2], "num": "300", "tens": 0, "hit": true}
 {"target_issue": "2026318", "kill": 5, "win": 40, "k": 256, "published_at": "2026-11-27 22:42:19", "last_issue": "2026317", "last_draw": "300", "top3": [5, 9, 4], "num": "226", "tens": 2, "hit": true}
 {"target_issue": "2026319", "kill": 9, "win": 90, "k": 48, "published_at": "2026-11-28 21:47:08", "last_issue": "2026318", "last_draw": "226", "top3": [9, 3, 4], "num": "567", "tens": 6, "hit": true}
-{"target_issue": "2026320", "kill": 7, "win": 90, "k": 160, "published_at": "2026-11-29 21:44:08", "last_issue": "2026319", "last_draw": "567", "top3": [7, 2, 3]}
+{"target_issue": "2026320", "kill": 7, "win": 90, "k": 160, "published_at": "2026-11-29 21:44:08", "last_issue": "2026319", "last_draw": "567", "top3": [7, 2, 3], "num": "370", "tens": 7, "hit": false}
+{"target_issue": "2026321", "kill": 0, "win": 80, "k": 200, "published_at": "2026-12-01 04:44:33", "last_issue": "2026320", "last_draw": "370", "top3": [0, 7, 2]}
